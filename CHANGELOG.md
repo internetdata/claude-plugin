@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.1 - 2026-11-28
+
+### Fixes
+
+- review-traffic: the company comes with a paid plan or a free key's first lookups each day ([`b47b376`](https://github.com/internetdata/claude-plugin/commit/b47b376b4d7c1f934d9e96829e0c6a5e60525491))
+- README: a key answers every field on a paid plan or a free key's first lookups each day ([`96e556e`](https://github.com/internetdata/claude-plugin/commit/96e556e127b9d2b888272a3ab5aac55e401ee940))
+
 ## 1.4.0 - 2026-11-25
 
 ### Features
