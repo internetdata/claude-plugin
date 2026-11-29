@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.2 - 2026-11-29
+
+### Fixes
+
+- Skills: a capped answer's lookups come back with the day or a raised cap ([`4832611`](https://github.com/internetdata/claude-plugin/commit/4832611d15163ebc276662d979be8cde1d07f4da))
+
 ## 1.4.1 - 2026-11-28
 
 ### Fixes
