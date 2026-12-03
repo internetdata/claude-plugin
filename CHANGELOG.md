@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.3 - 2026-12-03
+
+### Fixes
+
+- investigate-domain-or-as: the company behind a domain, and its Reverse counts ([`24af381`](https://github.com/internetdata/claude-plugin/commit/24af381185baec2d1b212850aff881f44ce58621))
+
 ## 1.4.2 - 2026-11-29
 
 ### Fixes
