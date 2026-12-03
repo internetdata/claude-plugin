@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.4 - 2026-12-03
+
+### Fixes
+
+- Skills and README: a free key answers the basics on its quota ([`f5d79c3`](https://github.com/internetdata/claude-plugin/commit/f5d79c338b88c0512e98515d0da0467e7169aa78))
+
 ## 1.4.3 - 2026-12-03
 
 ### Fixes
