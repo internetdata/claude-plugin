@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.1 - 2026-12-04
+
+### Fixes
+
+- review-traffic: an ISP proxy is a datacenter server on ISP address space ([`ee37396`](https://github.com/internetdata/claude-plugin/commit/ee37396c442fa4e27d78ca2cb5f8b4b44bc72552))
+
 ## 1.5.0 - 2026-12-04
 
 ### Features
