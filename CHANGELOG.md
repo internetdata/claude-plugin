@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.0 - 2026-12-04
+
+### Features
+
+- Skills: a spent quota is quota_exceeded, and review-traffic reads ISP proxies ([`4ab8dc0`](https://github.com/internetdata/claude-plugin/commit/4ab8dc0342fa6c13dbc918ef1a47a10108ad30d8))
+
 ## 1.4.4 - 2026-12-03
 
 ### Fixes
