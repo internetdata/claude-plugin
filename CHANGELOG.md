@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.2 - 2026-12-05
+
+### Fixes
+
+- check-ips: names ISP proxies among what it answers ([`6615757`](https://github.com/internetdata/claude-plugin/commit/66157579a432abc7b1042849103fd84474ed7035))
+
 ## 1.5.1 - 2026-12-04
 
 ### Fixes
