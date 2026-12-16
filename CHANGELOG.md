@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.0 - 2026-12-16
+
+### Features
+
+- Skills: name IP Place, and review-traffic reads is_place ([`0016b46`](https://github.com/internetdata/claude-plugin/commit/0016b46e0adfff765d98f9b9408a9ac0d2f957a6))
+
 ## 1.5.2 - 2026-12-05
 
 ### Fixes
