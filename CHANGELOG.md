@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.2 - 2026-12-22
+
+### Fixes
+
+- Tag the directory listing's links with UTM ([`27994f9`](https://github.com/internetdata/claude-plugin/commit/27994f942c3011d85a5bfffc16cdd81f40fbf919))
+- review-traffic: say what each ISP proxy confidence means ([`ec62a8a`](https://github.com/internetdata/claude-plugin/commit/ec62a8aa80cb4ae201e5733f7d98e6e400d6118d))
+
 ## 1.6.1 - 2026-12-16
 
 ### Fixes
